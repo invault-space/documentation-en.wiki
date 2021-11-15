@@ -23,7 +23,7 @@ The specific request service is distinguished according to the access identifier
 
 {env}:Domain address
 
-test environment：{env}/open/api/v1
+test environment：https://api.invault.space/open/api/v1
 
 Production Environment：{env}/open/api/v1
 
